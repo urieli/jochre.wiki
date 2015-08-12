@@ -35,3 +35,26 @@ Parameters:
 * smoothing: the factor by which the probability unknown words will be multiplied. Each word in the beam is given a probability. If a word is known in the lexicon, it retains its original probability. If a word is unknown, the probability will be multiplied by this factor.
 
 ## Evaluation output files
+
+### KEMatrix file
+This file contains evaluation statistics for the full evaluation corpus, and for each individual file.
+
+Rows:
+* total%: the accuracy for words
+* totalLetter%: the accuracy for letters
+
+### Word list files
+The files with the suffixes: all.csv, err.csv, KC.csv, KE.csv, UC.csv and UE.csv all have the same format.
+They contain one row per word.
+Each word has the following columns:
+* realSeq: the correct sequence of letters (including merges & splits)
+* realWord: the correct letter sequence converted to a word (merges and splits converted to letters)
+* guessSeq: the guessed sequence of letters
+* guessWord: the guessed letter sequence converted to a word
+* realFreq: 1 if the real word is known, 0 if it is unknown (in the lexicon)
+* guessFreq: same as above for the guessed word
+* the remaining columns give the exact word location
+
+### F-score file
+A confustion matrix for all possible letters.
+This includes merged and split letters.
