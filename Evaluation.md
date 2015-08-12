@@ -10,3 +10,7 @@ You can now run the following command:
 <pre>
 java -Xmx8G -jar jochre-1.1.1b.jar command=evaluate lang=de outputDir=data/eval suffix=_noLex letterModel=letterModel=data/models/letters_yi_maxent.zip imageStatus=test beamWidth=10 save=false userId=1 dataSource=examples/conf/jdbc.properties logConfigFile=examples/conf/log4j.properties
 </pre>
+
+Parameters:
+
+* beamWidth: how many guesses to make per word
