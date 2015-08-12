@@ -11,7 +11,9 @@ You also need the following:
 First, you need to restore your backup to your local PostGreSQL database server.
 
 If the backup was created with the following command:
+<pre>
 pg_dump -Fc -U jochre -W --no-owner --no-privileges jochreyid > jochreyid_yyyymmdd.dump
+</pre>
 
 The restore can then be performed as follows:
 
