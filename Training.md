@@ -44,10 +44,20 @@ We can now run training as follows (MaxEnt model):
 java -Xmx8G -jar jochre-1.1.1b.jar command=train lang=yi features=examples/features/letters_simple.txt letterModel=data/models/letters_yi_maxent.zip algorithm=MaxEnt iterations=100 cutoff=3 imageStatus=training dataSource=examples/conf/jdbc.properties logConfigFile=examples/conf/log4j.properties
 </pre>
 
-Note that you can choose to name the model anything you like.
-For the language, choose an approximate ISO two-letter code of your target language (e.g. "de" for Alsacian).
+Parameters:
+* lang: the 2-letter ISO code for your language. If your language has no 2-letter code, use another language that's close to yours.
+* letterModel: the location of the OCR model to save. Note that you can choose to name the model anything you like.
+* imageStatus: which images to use for training. If you choose "training", it will include all images marked "Training - validated" on JochreWeb. If you choose "all", it will include all images marked "Training - Validated", "Training - Heldout", and "Training - Test". Other options are "test" and "heldOut". You can include several comma-delimited options.
+* algorithm: MaxEnt or LinearSVM
+* iterations: number of training iterations for MaxEnt. More is better. Try 100 to start with.
+* cutoff: how many times a feature must appear to be included in training. Default is 1.
 
 A similar command for a linear SVM model (more accurate, but longer to train):
 <pre>
 java -Xmx8G -jar jochre-1.1.1b.jar command=train lang=yi features=examples/features/letters_simple.txt letterModel=data/models/letters_yi_svm.zip algorithm=LinearSVM linearSVMCost=0.5 linearSVMEpsilon=0.1 cutoff=3 imageStatus=training dataSource=examples/conf/jdbc.properties logConfigFile=examples/conf/log4j.properties
 </pre>
+
+Parameters for LinearSVM:
+* algorithm: LinearSVM
+* linearSVMCost: the linear SVM C parameter. Values to try are powers of 2: 0.125, 0.25, 0.5, 1.0, 2.0, 4.0
+* linearSVMEpsilon: the linear SVM epsilon parameter. Values to try are: 0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1.0
