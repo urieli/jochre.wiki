@@ -41,8 +41,11 @@ It is assumed that certain pages were marked as "Training - Validated" in Jochre
 
 We can now run training as follows (MaxEnt model):
 <pre>
-java -Xmx8G -jar jochre-1.1.1b.jar command=train lang=yi features=examples/features/letters_simple.txt letterModel=data/models/letters_yi_svm.zip algorithm=MaxEnt iterations=100 cutoff=3 imageStatus=training dataSource=examples/conf/jdbc.properties logConfigFile=examples/conf/log4j.properties
+java -Xmx8G -jar jochre-1.1.1b.jar command=train lang=yi features=examples/features/letters_simple.txt letterModel=data/models/letters_yi_maxent.zip algorithm=MaxEnt iterations=100 cutoff=3 imageStatus=training dataSource=examples/conf/jdbc.properties logConfigFile=examples/conf/log4j.properties
 </pre>
+
+Note that you can choose to name the model anything you like.
+For the language, choose an approximate ISO two-letter code of your target language (e.g. "de" for Alsacian).
 
 A similar command for a linear SVM model (more accurate, but longer to train):
 <pre>
