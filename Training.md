@@ -12,7 +12,7 @@ First, you need to restore your backup to your local PostGreSQL database server.
 
 If the backup was created with the following command:
 <pre>
-pg_dump -Fc -U jochre -W --no-owner --no-privileges jochreyid > jochreyid_yyyymmdd.dump
+pg_dump -Fc -U nlp -W --no-owner --no-privileges jochreyid > jochreyid_yyyymmdd.dump
 </pre>
 
 The restore can then be performed as follows:
@@ -27,12 +27,12 @@ Shall the new role be a superuser? (y/n) y
 
 Create the new database (you can choose any name you like, "jochreyid" below is for jochre and Yiddish):
 <pre>
-sudo -u postgres createdb -O jochre -E "UTF8" jochreyid
+sudo -u postgres createdb -O nlp -E "UTF8" jochreyid
 </pre>
 
 Restore the database dump:
 <pre>
-pg_restore -U jochre -W -d jochreyid jochreyid_yyyymmdd.dump
+pg_restore -U nlp -W -d jochreyid jochreyid_yyyymmdd.dump
 </pre>
 
 You will need to correct the file in examples/conf/jdbc.properties to point at your new database with the new login credentials.
