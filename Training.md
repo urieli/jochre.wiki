@@ -19,7 +19,7 @@ The restore can then be performed as follows:
 
 Create the new user (if it does not yet exist);
 <pre>
-sudo -u postgres createuser -P jochre
+sudo -u postgres createuser -P nlp
 Enter password for new role:
 Enter it again:
 Shall the new role be a superuser? (y/n) y
