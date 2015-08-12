@@ -2,12 +2,12 @@
 
 Jochre is a supervised machine learning based OCR engine.
 
-There are several operating modes:
+There are several phases :
 
-1. **Annotation** - Annotation of a training/evaluation corpus using JochreWeb
-1. **Training** - Construction of the OCR model
-2. **Evaluation** - Evaluating the accuracy of the OCR model
-3. **Analysis** - Use of an existing model to analyse new scanned pages
+1. **[[Annotation|Annotation]]** - Annotation of a training/evaluation corpus using JochreWeb
+1. **[[Training|Training]]** - Construction of the OCR model
+2. **[[Evaluation|Evaluation]]** - Evaluating the accuracy of the OCR model
+3. **[[Analysis|Analysis]]** - Use of an existing model to analyse new scanned pages
 
 Annotation requires the JochreWeb application.
 Training and evaluation require a Jochre database constructed using JochreWeb.
