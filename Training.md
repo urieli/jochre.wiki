@@ -25,7 +25,7 @@ Enter it again:
 Shall the new role be a superuser? (y/n) y
 </pre>
 
-Create the new database:
+Create the new database (you can choose any name you like, "jochreyid" below is for jochre and Yiddish):
 <pre>
 sudo -u postgres createdb -O jochre -E "UTF8" jochreyid
 </pre>
