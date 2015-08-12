@@ -61,3 +61,25 @@ Parameters for LinearSVM:
 * algorithm: LinearSVM
 * linearSVMCost: the linear SVM C parameter. Values to try are powers of 2: 0.125, 0.25, 0.5, 1.0, 2.0, 4.0
 * linearSVMEpsilon: the linear SVM epsilon parameter. Values to try are: 0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1.0
+
+### Changing page status
+If for any reason your database copy has the wrong statuses, you can update them locally as follows.
+Run psql for your database (or open the SQL editor in pgAdminIII).
+
+Run the following queries to update all pages in a given document (the document id can be seen on JochreWeb):
+<pre>
+UPDATE ocr_image SET image_imgstatus_id=(SELECT imgstatus_id FROM ocr_image_status WHERE imgstatus_name='Training - validated')
+WHERE image_page_id IN (SELECT page_id FROM ocr_page WHERE page_doc_id=8);
+</pre>
+
+Run the following query to update a page by index:
+<pre>
+UPDATE ocr_image SET image_imgstatus_id=(SELECT imgstatus_id FROM ocr_image_status WHERE imgstatus_name='Training - validated')
+WHERE image_page_id IN (SELECT page_id FROM ocr_page WHERE page_doc_id=8 AND page_index=15);
+</pre>
+
+The image statuses that can be used are:
+* 'Training - new' : exclude from training and evaluation
+* 'Training - validated' : use for training
+* 'Training - hold-out' : use for evaluation during model tuning
+* 'Training - test' : use for final evaluation
