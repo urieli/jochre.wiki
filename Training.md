@@ -1,5 +1,3 @@
-# Training a new OCR model
-
 In order to train a new OCR model, you need to download and unzip the latest Jochre release.
 
 You also need the following:
