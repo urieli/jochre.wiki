@@ -1,5 +1,3 @@
-# Analysing an image or PDF file with Jochre
-
 Once you have a model (see [[Training|Training]]), you can analyse any image file or PDF file (containing one image per page).
 
 The command is as follows:
