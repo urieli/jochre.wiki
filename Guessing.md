@@ -1,8 +1,14 @@
 In Jochre, letter guessing uses supervised machine learning techniques.
 
-During training, we construct a letter model based on the annotated training corpus.
+During [[training|training]]], we construct a letter model based on the annotated training corpus. We can use various classifiers, such as Maximum Entropy or Linear SVM.
 
 Under the hood, this involves applying a set of features to each shape in the training corpus, and automatically calculating which features favour which letters.
+
+The features are then applied to the shapes during analysis, and the model is used to construct a probability distribution of letters for each shape.
+
+When analysing a given group of shapes to construct a word, we keep the _n_ most likely analyses after each step, in what is known as a beam of width _n_. The final result is _n_ possible analyses for each word.
+
+## Available features
 
 Jochre comes with a set of built-in generic features, including:
 * Ngram2 : the letter guessed by Jochre (or annotated) for the previous shape
