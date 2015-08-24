@@ -15,8 +15,8 @@ Analysis requires a model constructed during training, but no longer requires th
 
 During analysis (and evaluation), Jochre involves the following steps:
 
-1. **Segmentation** : break up the images into paragraphs, rows, groups (representing words) and shapes (representing letters). This uses ad-hoc statistical algorithms.
-2. **Guessing** : apply the model to guess the _n_ most probable words for each group (this list is known as the "beam").
-3. **Post-processing** : use of a lexicon to reorder the words in the beam, and select the most likely analysis.
+1. **[[Segmentation|Segmentation]]** : break up the images into paragraphs, rows, groups (representing words) and shapes (representing letters). This uses ad-hoc statistical algorithms.
+2. **[[Guessing|Guessing]]** : apply the model to guess the _n_ most probable words for each group (this list is known as the "beam").
+3. **[[Post-processing|Post-processing]]** : use of a lexicon to reorder the words in the beam, and select the most likely analysis.
 
 
