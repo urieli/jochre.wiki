@@ -1,6 +1,6 @@
 [[images/jochreLogo300px.png]]
 
-Jochre is a supervised machine learning based OCR engine.
+Jochre is an OCR package based on supervised machine learning techniques. It has been applied to several languages, including Yiddish, Occitan and Alsacien.
 
 There are several phases :
 
