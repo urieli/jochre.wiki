@@ -1,5 +1,3 @@
-# Evaluating an OCR model
-
 In order to evaluate an OCR model, you first need to train the model as described in [[Training|Training]].
 
 This tutorial assumes you have already followed the instructions in Training, so that you have a local PostGreSQL database containing the training corpus built using JochreWeb, as well as an OCR model.
