@@ -1,6 +1,6 @@
 In Jochre, letter guessing uses supervised machine learning techniques.
 
-During [[training|training]]], we construct a letter model based on the annotated training corpus. We can use various classifiers, such as Maximum Entropy or Linear SVM.
+During [[training|training]], we construct a letter model based on the annotated training corpus. We can use various classifiers, such as Maximum Entropy or Linear SVM.
 
 Under the hood, this involves applying a set of features to each shape in the training corpus, and automatically calculating which features favour which letters.
 
