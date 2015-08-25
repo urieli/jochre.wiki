@@ -10,7 +10,7 @@ If we run Jochre analysis with a beam width of 3, a lexicon containing the word 
 <tr><td><img src="images/acordat.gif" width="100px"/></td><td><b>initial score</b></td><td><b>known?</b></td><td><b>adjusted score</b></td></tr>
 <tr><td>acordot</td><td>72.0%</td><td>no (×0.5)</td><td>36.0%</td></tr>
 <tr><td>acordat</td><td>70.1%</td><td>yes (×1.0)</td><td>70.1%</td></tr>
-<tr><td>acordet</td><td>74.3%</td><td>no (×0.5)</td><td>32.2%</td></tr>
+<tr><td>acordet</td><td>64.3%</td><td>no (×0.5)</td><td>32.2%</td></tr>
 </table>
 
 As can be seen, the analysis "acordot" was initially most probable, but after post-processing, "acordat" became the most probable.
