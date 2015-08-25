@@ -9,7 +9,7 @@ In order to train a new OCR model, you need to download and unzip the latest Joc
 You also need the following:
 
 * Java v1.7+
-* PostGreSQL server v9+
+* PostGreSQL server v9+ ([download here](http://www.postgresql.org/download/))
 * A backup of a training corpus database constructed using JochreWeb
 
 First, you need to restore your backup to your local PostGreSQL database server.
