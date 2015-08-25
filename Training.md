@@ -1,3 +1,9 @@
+Training involves the automatic construction of an OCR letter guessing model based on a previously annotated training corpus.
+
+To this end, a set of [[Features|Features]] is applied to each shape in the training corpus. These generate a formal description of the shape, which is also associated with a letter, since the corpus has already been annotated.
+The probabilistic classifier then applies a machine learning algorithm to iteratively find a relative weight for each possible feature result and each possible letter.
+The final set of weights is stored in the OCR model.
+
 In order to train a new OCR model, you need to download and unzip the latest Jochre release.
 
 You also need the following:
@@ -44,6 +50,7 @@ java -Xmx2G -jar jochre-1.1.2b.jar command=train lang=yi features=examples/featu
 
 Parameters:
 * lang: the 2-letter ISO code for your language. If your language has no 2-letter code, use another language that's close to yours.
+* features: a file containing feature descriptors to use in training, as described in [[Features|Features]].
 * letterModel: the location of the OCR model to save. Note that you can choose to name the model anything you like.
 * imageStatus: which images to use for training. If you choose "training", it will include all images marked "Training - validated" on JochreWeb. If you choose "all", it will include all images marked "Training - Validated", "Training - Heldout", and "Training - Test". Other options are "test" and "heldOut". You can include several comma-delimited options.
 * algorithm: MaxEnt or LinearSVM

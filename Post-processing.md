@@ -1,6 +1,6 @@
 During letter guessing, Jochre constructs a beam of width _n_ containing the _n_ most probable analyses for the word in question.
 
-Currently, post-processing involves lowering the scores of unknown words in the beam.
+Currently, post-processing involves reranking the word guesses in the beam, by lowering the scores of unknown words.
 These are simply multiplied by a factor, using the command-line option misnamed "smoothing" (since it is NOT applied as additive smoothing).
 
 For example, in an Occitan text, we might encounter the word "acordat" seen below.
@@ -16,3 +16,5 @@ If we run Jochre analysis with a beam width of 3, a lexicon containing the word 
 As can be seen, the analysis "acordot" was initially most probable, but after post-processing, "acordat" became the most probable.
 
 The actual unknown word reduction factor to apply depends on lexicon coverage and training corpus quality. For Yiddish and Occitan, our experiments currently show an ideal factor of 0.75.
+
+Given a lexicon with relative word frequencies, it is also possible to increase the score of common words by a logarithmic factor, although in our experiments this does not improve analysis.
