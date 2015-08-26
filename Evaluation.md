@@ -6,7 +6,7 @@ It also assumes that you have marked certain pages in your corpus as "Training -
 
 You can now run the following command:
 <pre>
-java -Xmx2G -jar jochre-1.1.2b.jar command=evaluate lang=yi outputDir=data/eval suffix=_noLex letterModel=letterModel=data/models/letters_yi_maxent.zip imageStatus=test beamWidth=10 save=false userId=1 dataSource=examples/conf/jdbc.properties logConfigFile=examples/conf/log4j.properties
+java -Xmx2G -jar jochre-1.1.2b.jar command=evaluate lang=yi outputDir=data/eval suffix=_noLex letterModel=data/models/letters_yi_maxent.zip imageStatus=test beamWidth=10 save=false userId=1 dataSource=examples/conf/jdbc.properties logConfigFile=examples/conf/log4j.properties
 </pre>
 
 Parameters:
@@ -25,7 +25,7 @@ java -Xmx2G -jar jochre-1.1.2b.jar command=serializeLexicon lang=de file=data/le
 
 You can now evaluate with the lexicon as follows:
 <pre>
-java -Xmx2G -jar jochre-1.1.2b.jar command=evaluate lang=yi outputDir=data/eval suffix=_lex letterModel=letterModel=data/models/letters_yi_maxent.zip imageStatus=test beamWidth=10 save=false userId=1 dataSource=examples/conf/jdbc.properties logConfigFile=examples/conf/log4j.properties lexicon=data/lexiconZip/my_lexicon.zip smoothing=0.75
+java -Xmx2G -jar jochre-1.1.2b.jar command=evaluate lang=yi outputDir=data/eval suffix=_lex letterModel=data/models/letters_yi_maxent.zip imageStatus=test beamWidth=10 save=false userId=1 dataSource=examples/conf/jdbc.properties logConfigFile=examples/conf/log4j.properties lexicon=data/lexiconZip/my_lexicon.zip smoothing=0.75
 </pre>
 
 Parameters:
