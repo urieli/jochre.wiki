@@ -2,7 +2,7 @@ Once you have a model (see [[Training|Training]]), you can analyse any image fil
 
 The command is as follows:
 <pre>
-java -Xmx2G -jar jochre-1.1.2b.jar command=analyseFile lang=yi outputDir=data/output letterModel=data/models/letters_yi_maxent.zip beamWidth=10 file=data/input/test.jpeg lexicon=data/lexicon/my_lexicon.zip outputFormat=Text,Alto3,HTML,UnknownWords junkThreshold=0.0 showSeg=false logConfigFile=examples/conf/log4j.properties
+java -Xmx2G -Dconfig.file=examples/conf/jochre.conf -jar jochre-x.x.x.jar command=analyseFile outputDir=data/output letterModel=data/models/letters_oc_1.zip beamWidth=10 file=data/input/test.jpeg lexicon=data/lexicon/my_lexicon.zip outputFormat=Text,Alto3,HTML,UnknownWords junkThreshold=0.0 logConfigFile=examples/conf/logback.xml
 </pre>
 
 Parameters:
