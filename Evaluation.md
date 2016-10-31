@@ -6,7 +6,7 @@ It also assumes that you have marked certain pages in your corpus as "Training -
 
 You can now run the following command:
 <pre>
-java -Xmx2G -jar jochre-1.1.2b.jar command=evaluate lang=yi outputDir=data/eval suffix=_noLex letterModel=data/models/letters_yi_maxent.zip imageStatus=test beamWidth=10 save=false userId=1 dataSource=examples/conf/jdbc.properties logConfigFile=examples/conf/log4j.properties
+java -Xmx2G -Dconfig.file=examples/conf/jochre.conf -jar jochre-x.x.x.jar command=evaluate outputDir=data/eval suffix=_noLex letterModel=data/models/letters_oc_1.zip imageStatus=test beamWidth=10 logConfigFile=examples/conf/logback.xml
 </pre>
 
 Parameters:
@@ -20,17 +20,16 @@ The lexicon simply needs to list one word per line, giving possible words in the
 The lexicon loads faster if it is serialized.
 To serialize a lexicon, run the following command:
 <pre>
-java -Xmx2G -jar jochre-1.1.2b.jar command=serializeLexicon lang=de file=data/lexicon/my_lexicon.txt outputFile=data/lexiconZip/my_lexicon.zip
+java -Xmx2G -Dconfig.file=examples/conf/jochre.conf -jar jochre-x.x.x.jar command=serializeLexicon file=data/lexicon/my_lexicon.txt outputFile=data/lexiconZip/my_lexicon.zip
 </pre>
 
 You can now evaluate with the lexicon as follows:
 <pre>
-java -Xmx2G -jar jochre-1.1.2b.jar command=evaluate lang=yi outputDir=data/eval suffix=_lex letterModel=data/models/letters_yi_maxent.zip imageStatus=test beamWidth=10 save=false userId=1 dataSource=examples/conf/jdbc.properties logConfigFile=examples/conf/log4j.properties lexicon=data/lexiconZip/my_lexicon.zip smoothing=0.75
+java -Xmx2G -Dconfig.file=examples/conf/jochre.conf -jar jochre-x.x.x.jar command=evaluate outputDir=data/eval suffix=_lex letterModel=data/models/data/models/letters_oc_1.zip imageStatus=test beamWidth=10 logConfigFile=examples/conf/logback.xml lexicon=data/lexiconZip/my_lexicon.zip
 </pre>
 
 Parameters:
 * lexicon: the serialized lexicon, or a directory containing one or more serialized lexicons
-* smoothing: the factor by which the probability unknown words will be multiplied. Each word in the beam is given a probability. If a word is known in the lexicon, it retains its original probability. If a word is unknown, the probability will be multiplied by this factor.
 
 ## Evaluation output files
 
