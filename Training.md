@@ -66,10 +66,10 @@ UPDATE ocr_image SET image_imgstatus_id=(SELECT imgstatus_id FROM ocr_image_stat
 WHERE image_page_id IN (SELECT page_id FROM ocr_page WHERE page_doc_id=8);
 </pre>
 
-Run the following query to update a page by index:
+Run the following query to update a page by index (in this case to change pages 14 and 15 of doc id 8):
 <pre>
 UPDATE ocr_image SET image_imgstatus_id=(SELECT imgstatus_id FROM ocr_image_status WHERE imgstatus_name='Training - validated')
-WHERE image_page_id IN (SELECT page_id FROM ocr_page WHERE page_doc_id=8 AND page_index=15);
+WHERE image_page_id IN (SELECT page_id FROM ocr_page WHERE page_doc_id=8 AND page_index IN (14,15));
 </pre>
 
 The image statuses that can be used are:
