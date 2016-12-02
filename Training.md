@@ -77,3 +77,13 @@ The image statuses that can be used are:
 * 'Training - validated' : use for training
 * 'Training - hold-out' : use for evaluation during model tuning
 * 'Training - test' : use for final evaluation
+
+You can see totals for each status for existing documents using the following command:
+<pre>
+select doc_name, imgstatus_name, count(*) from ocr_image
+inner join ocr_page on image_page_id = page_id
+inner join ocr_document on page_doc_id = doc_id
+inner join ocr_image_status on image_imgstatus_id = imgstatus_id
+group by doc_name, imgstatus_name
+order by doc_name, imgstatus_name;
+</pre>
