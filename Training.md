@@ -8,7 +8,7 @@ In order to train a new OCR model, you need to download and unzip the latest Joc
 
 You also need the following:
 
-* Java v1.7+
+* Java v1.8+
 * PostGreSQL server v9+ ([download here](http://www.postgresql.org/download/))
 * A backup of a training corpus database constructed using JochreWeb
 
@@ -60,7 +60,17 @@ Note: for large databases, you may need more than 2 Gigabytes - change the param
 If for any reason your database copy has the wrong statuses, you can update them locally as follows.
 Run psql for your database (or open the SQL editor in pgAdminIII).
 
-Run the following queries to update all pages in a given document (the document id can be seen on JochreWeb):
+Run the following query to see the current status of pages in a given set of documents (the document id can be seen on JochreWeb):
+<pre>
+select doc_name, page_index, imgstatus_name from ocr_image
+inner join ocr_page on image_page_id = page_id
+inner join ocr_document on page_doc_id = doc_id
+inner join ocr_image_status on image_imgstatus_id = imgstatus_id
+where doc_id in (4,5)
+order by doc_name, page_index;
+</pre>
+
+Run the following queries to update all pages in a given document:
 <pre>
 UPDATE ocr_image SET image_imgstatus_id=(SELECT imgstatus_id FROM ocr_image_status WHERE imgstatus_name='Training - validated')
 WHERE image_page_id IN (SELECT page_id FROM ocr_page WHERE page_doc_id=8);
