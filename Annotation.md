@@ -31,7 +31,7 @@ Create the database on postgresql, and populate it with the following scripts:
 - https://github.com/urieli/jochre/blob/master/jochre_core/sql/insert_user.sql
 
 Copy the configuration in my_path/jochre/jochre_web/examples/jochre-web-occitan.conf
-and change the parameters to point at your databse and your locale.
+and change the parameters to point at your database and your locale.
 
 Edit the Tomcat config file to point at your configuration:
 <pre>
