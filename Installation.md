@@ -1,0 +1,22 @@
+To install Jochre, you need Java 1.8+, Maven and Git.
+
+Place yourself in the parent directory, inside of which you would like to install Jochre.
+
+Clone the Jochre repository as follows:
+```
+> git clone git@github.com:urieli/jochre.git
+```
+
+Next, enter the Jochre directory and build it:
+```
+> cd jochre
+> cd jochre_parent
+> mvn clean package
+```
+
+If all has gone well, you should now have all Jochre packages inside the `jochre_distribution/target/jochre-distribution-X.X.X-bin` directory, where `X.X.X` is the current Jochre version.
+```
+> cd ../jochre_distribution/target/jochre-distribution-X.X.X-bin
+> ls jochre*
+jochre-core-X.X.X.jar  jochre-search-X.X.X.jar  jochre-search-webapp-X.X.X.war  jochre-utils-X.X.X.jar  jochre-web-X.X.X.war  jochre-yiddish-X.X.X.jar
+```
