@@ -21,4 +21,5 @@ During analysis (and evaluation), Jochre involves the following steps:
 2. **[[Guessing|Guessing]]** : apply the model to guess the _n_ most probable words for each group (this list is known as the "beam").
 3. **[[Post-processing|Post-processing]]** : use of a lexicon to rerank the words in the beam, and select the most likely analysis.
 
+See [[Installation|Installation]] for Jochre installation instructions.
 
