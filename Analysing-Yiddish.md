@@ -18,9 +18,15 @@ Let's assume you want to analyse Sholem Aleykhem's "Tevye der milkhiker". Copy t
 
 Now, in the `jochre` directory, run the following command:
 ```
-java -jar -Xmx3G bin/jochre-yiddish-X.X.X.jar command=analyseFile file=input/nybc200076.pdf outDir=output/nybc200076 lexicon=resources/JochreYiddishLexicon.zip letterModel=resources/yiddish_letter_model.zip outputFormat=Alto4zip,HTML,Text
+java -jar -Xmx3G bin/jochre-yiddish-X.X.X.jar command=analyseFile file=input/nybc200076.pdf outDir=output/nybc200076 lexicon=resources/JochreYiddishLexicon.zip letterModel=resources/yiddish_letter_model.zip outputFormat=Alto4zip,HTML,Text,ImageExtractor
 ```
 
 To analyse only a subset of pages, use the additional parameters `first` and `last`, as in `first=18 last=30`.
 
-The available output formats are listed [here](https://github.com/urieli/jochre/blob/dc7b3df80506a8a6d6b7b9e250b32bb9fa881ea5/jochre_core/src/main/java/com/joliciel/jochre/Jochre.java#L147).
+The output formats above allow you to:
+* `Alto4zip`: Generate an Alto4 layer of the book
+* `HTML`: Generate an HTML page of the book which can be opened in a browser
+* `Text`: Generate a text file containing the book's text
+* `ImageExtractor`: Extract the individual images analysed (useful when constructing a training/test corpus)
+
+The full list of available output formats are listed [here](https://github.com/urieli/jochre/blob/dc7b3df80506a8a6d6b7b9e250b32bb9fa881ea5/jochre_core/src/main/java/com/joliciel/jochre/Jochre.java#L147).
