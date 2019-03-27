@@ -1,4 +1,11 @@
-To install Jochre, you need Java 1.8+, Maven and Git.
+To install Jochre, you need [Java 1.8+](https://openjdk.java.net/), [Maven](https://maven.apache.org/users/index.html) and [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
+
+On Ubuntu, you can install them using:
+```
+sudo apt install default-jdk
+sudo apt install maven
+sudo apt install git
+```
 
 Place yourself in the parent directory, inside of which you would like to install Jochre.
 
@@ -11,7 +18,7 @@ Next, enter the Jochre directory and build it:
 ```
 > cd jochre
 > cd jochre_parent
-> mvn clean package
+> mvn clean package -DskipTests=true
 ```
 
 If all has gone well, you should now have all Jochre packages inside the `jochre_distribution/target/jochre-distribution-X.X.X-bin` directory, where `X.X.X` is the current Jochre version.
