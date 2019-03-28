@@ -11,14 +11,14 @@ Now, let's assume you created a working directory structure as follows:
 
 Copy the following resources into the `resources` directory:
 * [yiddish_letter_model.zip](https://github.com/urieli/jochre/releases/download/v2.3.5/yiddish_letter_model.zip)
-* [JochreYiddishLexicon.zip](https://github.com/urieli/jochre/releases/download/v2.3.5/JochreYiddishLexicon.zip)
+* [jochre-yiddish-lexicon-X.X.X.zip](https://github.com/urieli/jochre/releases/download/v2.3.5/jochre-yiddish-lexicon-1.0.1.zip)
 
 Let's assume you want to analyse Sholem Aleykhem's "Tevye der milkhiker". Copy the PDF into the `input` directory:
 * [nybc200076.pdf](https://ia902701.us.archive.org/34/items/nybc200076/nybc200076.pdf)
 
 Now, in the `jochre` directory, run the following command:
 ```
-java -jar -Xmx3G bin/jochre-yiddish-X.X.X.jar command=analyseFile file=input/nybc200076.pdf outDir=output/nybc200076 lexicon=resources/JochreYiddishLexicon.zip letterModel=resources/yiddish_letter_model.zip outputFormat=Alto4zip,HTML,Text,ImageExtractor
+java -jar -Xmx3G bin/jochre-yiddish-X.X.X.jar command=analyseFile file=input/nybc200076.pdf outDir=output/nybc200076 lexicon=resources/jochre-yiddish-lexicon-X.X.X.zip letterModel=resources/yiddish_letter_model.zip outputFormat=Alto4zip,HTML,Text,ImageExtractor
 ```
 
 To analyse only a subset of pages, use the additional parameters `first` and `last`, as in `first=18 last=30`.
