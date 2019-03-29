@@ -11,6 +11,11 @@ Place yourself in the parent directory, inside of which you would like to instal
 
 Clone the Jochre repository as follows:
 ```
+> git clone https://github.com/urieli/jochre.git
+```
+
+Or if you have a github account with a certificate:
+```
 > git clone git@github.com:urieli/jochre.git
 ```
 
