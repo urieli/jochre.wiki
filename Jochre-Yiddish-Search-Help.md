@@ -6,13 +6,13 @@ You will need to sign in to [the Yiddish Book Center's OCR search](https://ocr.y
 
 By default, if you enter several words, Jochre will search for a text containing ANY one of the words, with texts containing all words generally scored higher.
 
-# Query extension
+# Query expansion
 
-Jochre extends all search terms to alternative spellings.
+Jochre expands all search terms to alternative spellings.
 
 * Example: [a search for הונט](https://ocr.yiddishbookcenter.org/?page=1&query=%D7%94%D7%95%D7%A0%D7%98&author=&author=%7C&authorInclude=true&title=&fromYear=&toYear=&sortBy=score&reference=).
 
-By default, jochre extends all search terms to related terms (e.g. verb conjugations, plurals, diminutives, etc.). If you want to switch of this extension, select the "Strict" (שטרענג) option under advanced search.
+By default, jochre expands all search terms to related terms (e.g. verb conjugations, plurals, diminutives, etc.). If you want to switch of this extension, select the "Strict" (שטרענג) option under advanced search.
 
 * Example: [a strict search for הונט](https://ocr.yiddishbookcenter.org/?page=1&query=%D7%94%D7%95%D7%A0%D7%98&author=&author=%7C&authorInclude=true&title=&fromYear=&toYear=&strict=true&sortBy=score&reference=)
 
