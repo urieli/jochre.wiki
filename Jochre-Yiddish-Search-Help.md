@@ -79,3 +79,8 @@ You can limit your search to one or more references (separated by spaces).
 
 * Example: [Search for "כלב שבכלבים"](https://ocr.yiddishbookcenter.org/?page=1&query=%22%D7%9B%D7%9C%D7%91+%D7%A9%D7%91%D7%9B%D7%9C%D7%91%D7%99%D7%9D%22&author=&author=%7C&authorInclude=true&title=&fromYear=&toYear=&sortBy=score&reference=nybc211941) limited to the work referenced by nybc211941.
 
+# Searching by metadata only
+
+If you don't enter a search query, but do enter metadata criteria, Jochre will return the book references without any snippets.
+
+* Example: [A list of all works by דער טונקעלער](https://ocr.yiddishbookcenter.org/?page=1&query=&author=&author=%7C%D7%93%D7%A2%D7%A8+%D7%98%D7%95%D7%A0%D7%A7%D7%A2%D7%9C%D7%A2%D7%A8&authorInclude=true&title=&fromYear=&toYear=&sortBy=score&reference=).
